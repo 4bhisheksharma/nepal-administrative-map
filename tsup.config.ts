@@ -13,6 +13,7 @@ export default defineConfig({
   minify: false,
   external: ['react', 'react-dom', 'react/jsx-runtime'],
   treeshake: true,
-  splitting: false,
+  // Both entry points must use the same region objects as Map keys.
+  splitting: true,
   target: 'es2020',
 });
